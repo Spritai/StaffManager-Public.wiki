@@ -11,6 +11,7 @@
 
 ## 3. Absent
 
+<img width="882" height="553" alt="image" src="https://github.com/user-attachments/assets/2a424591-cfef-47c4-9c54-b45f1c4d9bcc" />
 
 
 
