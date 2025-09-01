@@ -32,9 +32,10 @@ Make sure your environment meets the following:
 
 ### 2. Create a database
 
-- Using phpMyAdmin or MySQL CLI, create a new database. Example:
 `https://sql.sh/cours/create-database`
+- Using phpMyAdmin or MySQL CLI, create a new database. 
 
+Example:
 
 ```sql
 CREATE DATABASE staffmanager CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
