@@ -33,7 +33,7 @@ Make sure your environment meets the following:
 ### 2. Create a database
 
 - Using phpMyAdmin or MySQL CLI, create a new database. Example:
-
+`https://sql.sh/cours/create-database`
 
 
 ```sql
