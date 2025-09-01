@@ -26,7 +26,7 @@ Make sure your environment meets the following:
 ### 1. Place the project
 
 - Copy the `StaffManager` project to your web server folder (e.g., `htdocs` for XAMPP).  
-- Ensure all files are intact, including `install.php` and `.env.example`.
+- Ensure all files are intact, including `install.php` and `.env`.
 
 ---
 
