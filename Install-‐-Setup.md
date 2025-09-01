@@ -40,5 +40,13 @@ Example:
 ```sql
 CREATE DATABASE staffmanager CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 ````
-sss
+
+# Configuring the `.env` File
+
+After installing the database and initializing the site with `install.php`, you need to configure the `.env` file to connect the application to your database.
+
+### 3. Config .env file for your DB
+
+The `.env` file is located in the root directory of your project:
+
 
