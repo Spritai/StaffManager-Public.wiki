@@ -1,3 +1,8 @@
+
+<img width="912" height="344" alt="Screenshot 2025-09-01 143417" src="https://github.com/user-attachments/assets/e85c25bc-1e69-4d20-bacb-78afd4996263" />
+
+
+
 # Initializing StaffManager with `install.php`
 
 The `install.php` file helps set up the database and create the initial configuration for StaffManager. This is a one-time process required before using the application.
@@ -32,7 +37,4 @@ Make sure your environment meets the following:
 
 
 ```sql
-CREATE DATABASE staffmanager CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci; ```` ``` ````
-
-
-sd
+CREATE DATABASE staffmanager CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
