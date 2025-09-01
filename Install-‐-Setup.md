@@ -32,8 +32,6 @@ Make sure your environment meets the following:
 
 
 ```sql
-CREATE DATABASE staffmanager CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci; ```
+CREATE DATABASE staffmanager CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 
-
-<img width="912" height="344" alt="Screenshot 2025-09-01 143417" src="https://github.com/user-attachments/assets/be4be552-5bef-4907-9263-1b99776e4b15" />
-
+---
