@@ -52,9 +52,8 @@ The `.env` file is located in the root directory of your project:
 
 
 
-## ENV FIle
+# .ENV file configuration
 
-# Database configuration
 ````
 DB_HOST=localhost          # Database host
 DB_USER=root               # Database username
@@ -96,10 +95,4 @@ API_KEY=324acdac4725425e9a72ed017b9b58b5
 ENABLE_RANK_COLORS=true
 
 
-
-
-
-
-
-
-#Thank you for purchasing Staff-Manager.
+````
