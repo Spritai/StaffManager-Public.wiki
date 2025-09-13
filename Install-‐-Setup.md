@@ -117,9 +117,27 @@ _So for the person who creates the site you have to check both, admin and supera
 
 # Global site configurations
 
-### Ranks config
+### Ranks Config
 <img width="585" height="306" alt="image" src="https://github.com/user-attachments/assets/b06a6162-bea1-4f20-a048-bb5df0a23452" />
+_The rank configuration allows you to modify or add the ranks that are present on your server._
 
-### Serivce config
+### Services Config
 <img width="581" height="213" alt="image" src="https://github.com/user-attachments/assets/c66702ea-1f0e-49af-810a-6163f44f99bc" />
+The service configuration allows you to differentiate staff from one server to another.
+For example, if you have two servers with two different themes (in Minecraft: Skyblock, Survival), then in the service configuration you can set Skyblock and Survival.
+The service color scheme is currently useless.
 
+_**Multi-server management is not yet supported. It will come in future updates.**_
+
+### Adverts Config
+<img width="581" height="315" alt="image" src="https://github.com/user-attachments/assets/d17741b6-d962-4850-a872-346d193f84f2" />
+
+As for the configuration of warnings, it allows you to set up a table of sanctions, to avoid abusive sanctions.
+The warning time allows for the implementation of an active warning system that allows you to know if a staff member has an active warning.
+
+
+### Saves
+
+<img width="577" height="123" alt="image" src="https://github.com/user-attachments/assets/957533a5-9fe5-488d-9cee-485a88900bac" />
+
+As the name suggests, it allows you to download the site database, so that you can transfer the data if you change host.
