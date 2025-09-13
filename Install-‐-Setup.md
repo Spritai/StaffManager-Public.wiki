@@ -96,3 +96,11 @@ ENABLE_RANK_COLORS=true
 
 
 ````
+
+# Create a first user
+
+go to --> StaffManager/admin/login-create-user.php
+
+<img width="596" height="346" alt="image" src="https://github.com/user-attachments/assets/8ef112e9-abe8-4e0f-bb19-6a988c4a9800" />
+
+Default ID ----> user: admin ; password: admin
