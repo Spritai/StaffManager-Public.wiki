@@ -141,3 +141,11 @@ The warning time allows for the implementation of an active warning system that 
 <img width="577" height="123" alt="image" src="https://github.com/user-attachments/assets/957533a5-9fe5-488d-9cee-485a88900bac" />
 
 As the name suggests, it allows you to download the site database, so that you can transfer the data if you change host.
+
+
+
+
+# Additional information
+
+- The site is translated into several languages, but some elements may be omitted.
+- For any questions or bugs, you can go to discord (https://discord.gg/2AG8SUkgh5).
