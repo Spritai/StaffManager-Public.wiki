@@ -55,7 +55,7 @@ The `.env` file is located in the root directory of your project:
 ## ENV FIle
 
 # Database configuration
-
+````
 DB_HOST=localhost          # Database host
 DB_USER=root               # Database username
 DB_PASS=                   # Database password
@@ -76,7 +76,7 @@ DEFAULT_LANG=en            # Default language for the application
 
 # You need to create a Discord bot and retrieve its token
 
-DISCORD_BOT_TOKEN=NTI4MzM1Mjk4NTA2MTI5NDEy.G4f5mj.okhpZdmZ4MxlN_iWXfUCArGYCAH1kVEV23cTZc
+DISCORD_BOT_TOKEN=
 
 # API KEY
 
