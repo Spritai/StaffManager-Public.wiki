@@ -50,3 +50,56 @@ After installing the database and initializing the site with `install.php`, you 
 The `.env` file is located in the root directory of your project:
 
 
+
+
+## ENV FIle
+
+# Database configuration
+
+DB_HOST=localhost          # Database host
+DB_USER=root               # Database username
+DB_PASS=                   # Database password
+DB_NAME=staffmanager       # Name of the database to connect to
+
+# Admin credentials for creating/managing users
+# To access the user creation page, go here --> yourdomain.net/admin/login-create-user.php
+
+ADMIN_USER=admin           # Default admin username
+ADMIN_PASS=admin           # Default admin password
+
+# ⚠️ Security warning: Change the admin password before using in production!
+
+# Application default language
+# Supported languages: ['en', 'fr', 'es', 'tr', 'it', 'ru']
+
+DEFAULT_LANG=en            # Default language for the application
+
+# You need to create a Discord bot and retrieve its token
+
+DISCORD_BOT_TOKEN=NTI4MzM1Mjk4NTA2MTI5NDEy.G4f5mj.okhpZdmZ4MxlN_iWXfUCArGYCAH1kVEV23cTZc
+
+# API KEY
+
+# The API key was normally sent by the discord bot when you purchased staff-manager.
+# Don't worry if the bot is down, when it is operational, it will give you the license.
+# If you have a problem with a license you can open a ticket on discord. (https://discord.gg/2AG8SUkgh5)
+#If you encounter any bugs, please feel free to submit them to Discord.
+#Please bear with me and do not spam me with a ticket.
+
+API_KEY=324acdac4725425e9a72ed017b9b58b5
+
+
+# Config MISC
+
+# If you enable this setting, the grade colors will be displayed in the hierarchy page.
+
+ENABLE_RANK_COLORS=true
+
+
+
+
+
+
+
+
+#Thank you for purchasing Staff-Manager.
