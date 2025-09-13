@@ -113,3 +113,13 @@ The **admin**, which allows you to delete staff profiles.
 And the **Superadmin**, who is generally the one who installs and configures the site.
 
 _So for the person who creates the site you have to check both, admin and superadmin_
+
+
+# Global site configurations
+
+### Ranks config
+<img width="585" height="306" alt="image" src="https://github.com/user-attachments/assets/b06a6162-bea1-4f20-a048-bb5df0a23452" />
+
+### Serivce config
+<img width="581" height="213" alt="image" src="https://github.com/user-attachments/assets/c66702ea-1f0e-49af-810a-6163f44f99bc" />
+
