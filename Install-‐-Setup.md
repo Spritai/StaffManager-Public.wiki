@@ -104,3 +104,11 @@ go to --> `StaffManager/admin/login-create-user.php`
 <img width="596" height="346" alt="image" src="https://github.com/user-attachments/assets/8ef112e9-abe8-4e0f-bb19-6a988c4a9800" />
 
 Default ID ----> user: admin ; password: admin
+
+<img width="700" height="574" alt="image" src="https://github.com/user-attachments/assets/5ad1d520-4d14-4868-8cbd-c2509f7aa243" />
+
+Now you have access to the form to *create users*.
+There are three different users. *The first* is the one that only has permissions to *create profiles*, etc.
+The *admin*, which allows you to delete staff profiles.
+And the *Superadmin*, who is generally the one who installs and configures the site.
+
