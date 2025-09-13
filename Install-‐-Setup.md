@@ -149,3 +149,5 @@ As the name suggests, it allows you to download the site database, so that you c
 
 - The site is translated into several languages, but some elements may be omitted.
 - For any questions or bugs, you can go to discord (https://discord.gg/2AG8SUkgh5).
+- The API key system was implemented to prevent the site from being cracked with just the data files.
+- The SaaS version will be available based on demand. People who own the paid source code version will be able to access the SaaS version.
