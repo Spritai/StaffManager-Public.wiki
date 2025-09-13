@@ -112,3 +112,4 @@ There are three different users. **The first** is the one that only has permissi
 The **admin**, which allows you to delete staff profiles.
 And the **Superadmin**, who is generally the one who installs and configures the site.
 
+_So for the person who creates the site you have to check both, admin and superadmin_
