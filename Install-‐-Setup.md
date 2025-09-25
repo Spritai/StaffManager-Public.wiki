@@ -14,7 +14,7 @@ The `install.php` file helps set up the database and create the initial configur
 Make sure your environment meets the following:
 
 - **Web server:** Apache, Nginx, or built-in PHP server  
-- **PHP:** Version 8 or higher  
+- **PHP:** Version PHP 8.2.12
 - **Database:** MySQL or MariaDB  
 - **Composer:** For PHP dependencies  
 - **Writable directories:** Make sure the project folder is writable for configuration files
