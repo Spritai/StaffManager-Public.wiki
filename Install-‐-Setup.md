@@ -25,6 +25,7 @@ Make sure your environment meets the following:
 
 ### 1. Place the project
 
+- You have to go to Discord to get your **license** (https://discord.gg/SaY7NEHTSj)
 - Copy the `StaffManager` project to your web server folder (e.g., `htdocs` for XAMPP).  
 - Ensure all files are intact, including `install.php` and `.env`.
 
