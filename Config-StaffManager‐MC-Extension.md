@@ -28,6 +28,8 @@
 ``API_URL=http://127.0.0.1:8080/staffs/``
 ``API_KEY_MINECRAFT=MON_SUPER_SECRET``
 
+_Change the URL not yours_
+
 4. Set your API token in `config.yml`:
 
    ```yaml
