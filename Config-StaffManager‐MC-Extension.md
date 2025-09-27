@@ -31,12 +31,12 @@
 
 **Example of stored json code**
 
-``[``
-  ``{``
-    ``"activeDays": 1,``
-    ``"averageTime": 15.0,``
-    ``"totalConnections": 1,``
-    ``"name": "Spritai",``
-    ``"online": true``
-  ``}``
-``]``
+[
+  {
+    "activeDays": 1,
+    "averageTime": 15.0,
+    "totalConnections": 1,
+    "name": "Spritai",
+    "online": true
+  }
+]
